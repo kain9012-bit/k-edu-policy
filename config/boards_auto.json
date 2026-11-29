@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22 08:53:29",
+  "generated_at": "2026-11-29 09:23:31",
   "boards": [
     {
       "id": "seoul-bu01",
@@ -1009,7 +1009,8 @@
         "bbs_sn": "1564",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "행정과"
+      "dept_default": "행정과",
+      "missing_since": "2026-11-29"
     },
     {
       "id": "chungbuk-d14-1560",
@@ -1031,7 +1032,8 @@
         "bbs_sn": "1560",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "행정과"
+      "dept_default": "행정과",
+      "missing_since": "2026-11-29"
     },
     {
       "id": "chungbuk-d15-1631",
@@ -1384,7 +1386,8 @@
         "bbs_sn": "1654",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "노사정책과"
+      "dept_default": "노사정책과",
+      "missing_since": "2026-11-29"
     },
     {
       "id": "chungbuk-d23-1642",
@@ -1406,7 +1409,8 @@
         "bbs_sn": "1642",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "노사정책과"
+      "dept_default": "노사정책과",
+      "missing_since": "2026-11-29"
     },
     {
       "id": "chungbuk-d24-1600",
