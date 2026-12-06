@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 09:23:31",
+  "generated_at": "2026-12-06 09:58:09",
   "boards": [
     {
       "id": "seoul-bu01",
@@ -899,7 +899,8 @@
         "bbs_sn": "1394",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d11-1412",
@@ -921,7 +922,8 @@
         "bbs_sn": "1412",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d11-1396",
@@ -943,7 +945,8 @@
         "bbs_sn": "1396",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d11-1410",
@@ -965,7 +968,8 @@
         "bbs_sn": "1410",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d11-1407",
@@ -987,7 +991,8 @@
         "bbs_sn": "1407",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d14-1564",
@@ -1009,8 +1014,7 @@
         "bbs_sn": "1564",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "행정과",
-      "missing_since": "2026-11-29"
+      "dept_default": "행정과"
     },
     {
       "id": "chungbuk-d14-1560",
@@ -1032,8 +1036,7 @@
         "bbs_sn": "1560",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "행정과",
-      "missing_since": "2026-11-29"
+      "dept_default": "행정과"
     },
     {
       "id": "chungbuk-d15-1631",
@@ -1144,7 +1147,8 @@
         "bbs_sn": "1567",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "교육시설과"
+      "dept_default": "교육시설과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d19-2024",
@@ -1276,7 +1280,8 @@
         "bbs_sn": "1655",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d21-1660",
@@ -1298,7 +1303,8 @@
         "bbs_sn": "1660",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d21-1668",
@@ -1320,7 +1326,8 @@
         "bbs_sn": "1668",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d21-1659",
@@ -1342,7 +1349,8 @@
         "bbs_sn": "1659",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d21-1656",
@@ -1364,7 +1372,8 @@
         "bbs_sn": "1656",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d23-1654",
@@ -1802,7 +1811,8 @@
         "bbs_sn": "2347",
         "base": "https://www.pen.go.kr"
       },
-      "inactive_reason": "학교가 학교발전기금 운용계획을 직접 올리는 게시판. 본청 계획이 아니다."
+      "inactive_reason": "학교가 학교발전기금 운용계획을 직접 올리는 게시판. 본청 계획이 아니다.",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "busan-2349",
@@ -3613,7 +3623,8 @@
         "bbs_sn": "1437",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과"
+      "dept_default": "유초등교육과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d25-1662",
@@ -3743,7 +3754,8 @@
         "bbs_sn": "1398",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "체육건강안전과"
+      "dept_default": "체육건강안전과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "chungbuk-d21-1416",
@@ -3765,7 +3777,8 @@
         "bbs_sn": "1416",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-06"
     },
     {
       "id": "gyeonggi-1995",
@@ -4233,7 +4246,8 @@
         "page_param": "currPage",
         "bbs_sn": "2342",
         "base": "https://www.pen.go.kr"
-      }
+      },
+      "missing_since": "2026-12-06"
     },
     {
       "id": "gyeonggi-2430",
@@ -4276,7 +4290,8 @@
         "page_param": "currPage",
         "bbs_sn": "1767",
         "base": "https://www.cbe.go.kr"
-      }
+      },
+      "missing_since": "2026-12-06"
     },
     {
       "id": "gyeongbuk-5528",
