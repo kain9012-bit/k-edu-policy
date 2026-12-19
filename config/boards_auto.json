@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 16:58:58",
+  "generated_at": "2026-12-20 07:04:22",
   "boards": [
     {
       "id": "seoul-bu01",
@@ -1167,8 +1167,7 @@
         "bbs_sn": "2024",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "유초등교육과"
     },
     {
       "id": "chungbuk-d19-1452",
@@ -1190,8 +1189,7 @@
         "bbs_sn": "1452",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "유초등교육과"
     },
     {
       "id": "chungbuk-d19-1610",
@@ -1213,8 +1211,7 @@
         "bbs_sn": "1610",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "유초등교육과"
     },
     {
       "id": "chungbuk-d19-1548",
@@ -1236,8 +1233,7 @@
         "bbs_sn": "1548",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "유초등교육과"
     },
     {
       "id": "chungbuk-d19-1626",
@@ -1259,8 +1255,7 @@
         "bbs_sn": "1626",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "유초등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "유초등교육과"
     },
     {
       "id": "chungbuk-d21-1655",
@@ -1282,7 +1277,8 @@
         "bbs_sn": "1655",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d21-1660",
@@ -1304,7 +1300,8 @@
         "bbs_sn": "1660",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d21-1668",
@@ -1326,7 +1323,8 @@
         "bbs_sn": "1668",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d21-1659",
@@ -1348,7 +1346,8 @@
         "bbs_sn": "1659",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d21-1656",
@@ -1370,7 +1369,8 @@
         "bbs_sn": "1656",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d23-1654",
@@ -1392,7 +1392,8 @@
         "bbs_sn": "1654",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "노사정책과"
+      "dept_default": "노사정책과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d23-1642",
@@ -1414,7 +1415,8 @@
         "bbs_sn": "1642",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "노사정책과"
+      "dept_default": "노사정책과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d24-1600",
@@ -1436,7 +1438,8 @@
         "bbs_sn": "1600",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "예산과"
+      "dept_default": "예산과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "chungbuk-d24-1599",
@@ -1482,8 +1485,7 @@
         "base": "https://www.cbe.go.kr"
       },
       "dept_default": "중등교육과",
-      "inactive_reason": "학교별 운영계획서를 학교가 직접 올리는 게시판(진천고·세명고 등). 본청 계획이 아니다.",
-      "missing_since": "2026-12-13"
+      "inactive_reason": "학교별 운영계획서를 학교가 직접 올리는 게시판(진천고·세명고 등). 본청 계획이 아니다."
     },
     {
       "id": "chungbuk-d25-1487",
@@ -1506,8 +1508,7 @@
         "base": "https://www.cbe.go.kr"
       },
       "dept_default": "중등교육과",
-      "inactive_reason": "학교별 자율장학 운영계획을 학교가 직접 올리는 게시판. 본청 계획이 아니다.",
-      "missing_since": "2026-12-13"
+      "inactive_reason": "학교별 자율장학 운영계획을 학교가 직접 올리는 게시판. 본청 계획이 아니다."
     },
     {
       "id": "chungbuk-d25-1966",
@@ -1529,8 +1530,7 @@
         "bbs_sn": "1966",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "중등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "중등교육과"
     },
     {
       "id": "chungbuk-d25-1957",
@@ -1552,8 +1552,7 @@
         "bbs_sn": "1957",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "중등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "중등교육과"
     },
     {
       "id": "chungbuk-d25-1097",
@@ -1575,8 +1574,7 @@
         "bbs_sn": "1097",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "중등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "중등교육과"
     },
     {
       "id": "chungbuk-d26-2020",
@@ -3776,7 +3774,8 @@
         "bbs_sn": "1416",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "인성시민과"
+      "dept_default": "인성시민과",
+      "missing_since": "2026-12-20"
     },
     {
       "id": "gyeonggi-1995",
@@ -4202,8 +4201,7 @@
         "bbs_sn": "2114",
         "base": "https://www.cbe.go.kr"
       },
-      "dept_default": "중등교육과",
-      "missing_since": "2026-12-13"
+      "dept_default": "중등교육과"
     },
     {
       "id": "gyeonggi-2585",
@@ -4378,6 +4376,27 @@
         "base": "https://www.gbe.kr"
       },
       "missing_since": "2026-11-22"
+    },
+    {
+      "id": "incheon-2102",
+      "office": "incheon",
+      "board_name": "안전복지과",
+      "menu_path": "안전복지과",
+      "collector_type": "goe",
+      "board_type": "분산형",
+      "is_active": true,
+      "login_required": false,
+      "keep_all": false,
+      "license": "공공누리(기관 표기 확인)",
+      "robots": "확인 필요",
+      "max_pages": 2,
+      "config": {
+        "list_url": "https://www.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=2102&mi=12097",
+        "view_url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?bbsId=2102&mi=12097&nttSn=",
+        "page_param": "currPage",
+        "bbs_sn": "2102",
+        "base": "https://www.ice.go.kr"
+      }
     }
   ]
 }
